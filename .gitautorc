@@ -1,0 +1,33 @@
+# Git Auto Configuration
+# Place this file at: .gitautorc, ~/.gitautorc, or ~/.config/git-auto/config.yaml
+
+ollama:
+  host: "http://localhost:11434"
+  model: "qwen2.5-coder:latest"
+  temperature: 0.3
+  timeout: 30
+
+git:
+  default_base_branch: "main"
+  auto_push: true
+  create_pr_by_default: false
+
+behavior:
+  require_confirmation: true
+  dry_run_mode: false
+  verbose: false
+
+branch:
+  prefix_style: "conventional"  # conventional, jira, custom
+  max_length: 50
+  separator: "-"
+  
+commit:
+  style: "conventional"  # conventional, angular, custom
+  include_scope: true
+  include_body: false
+  
+pr:
+  default_draft: false
+  auto_assign: true
+  include_commit_details: true
